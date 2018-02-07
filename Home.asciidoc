@@ -1,0 +1,10 @@
+Welcome to the fi-travel wiki!
+The page build failed for the `master` branch with the following error:
+
+Your SCSS file `css/main.scss` has an error on line 7: Invalid CSS after " background-size": expected ";", was ": cover;". For more information, see https://help.github.com/articles/page-build-failed-invalid-sass-or-scss/.
+
+For information on troubleshooting Jekyll see:
+
+  https://help.github.com/articles/troubleshooting-jekyll-builds
+
+If you have any questions you can contact us by replying to this email.
